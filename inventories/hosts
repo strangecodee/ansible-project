@@ -1,0 +1,10 @@
+[staging]
+server1 ansible_host=192.168.1.2 ansible_user=ksnx
+
+[production]
+server2 ansible_host=192.168.1.52 ansible_user=shivam
+
+[testing]
+server3 ansible_host=192.168.1.150 ansible_user=anurag
+
+

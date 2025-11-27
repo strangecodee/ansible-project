@@ -1,0 +1,10 @@
+branch_name: "main"
+env_content: |
+  PORT=5000
+  DB_NAME=demo_db
+  DB_USER=test
+  DB_PASS=India@123
+  DB_HOST=192.168.1.150
+  SESSION_SECRET=a82e7ec24d9f2e3e35bf12d76e893b55689f4aef8953169e843aa42af718fcb34a25a1cb09b3e8c5535dc8defff87f5702e55945d7e79328d716c5934b1e024c
+  ADMIN_USERNAME=admin
+  ADMIN_PASSWORD=admin123
